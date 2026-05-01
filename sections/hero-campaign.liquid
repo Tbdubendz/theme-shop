@@ -1,0 +1,11 @@
+<section class='section motion-section'>
+  <div class='wrap grid cols-2'>
+    <div class='motion-reveal'>
+      <p class='kicker'>Drop 01 • Performance Layering • PULSE LAB</p>
+      <h1 class='h1'>{{ section.settings.title }}</h1><p>{{ section.settings.subtitle }}</p>
+      <a class='btn btn--accent' href='{{ section.settings.primary_link }}'>{{ section.settings.primary_label }}</a>
+      <a class='btn' href='{{ section.settings.secondary_link }}'>{{ section.settings.secondary_label }}</a>
+    </div><img class='motion-reveal' src='{{ section.settings.image | default: "pulse-hero-campaign.svg" | asset_url }}' alt='Campaign visual'>
+  </div>
+</section>
+{% schema %}{"name":"Hero campaign","settings":[{"type":"text","id":"title","default":"Engineered for relentless motion"},{"type":"textarea","id":"subtitle","default":"Premium activewear systems for training, recovery and daily commute."},{"type":"text","id":"primary_label","default":"Shop all"},{"type":"url","id":"primary_link","default":"/collections/all"},{"type":"text","id":"secondary_label","default":"Read story"},{"type":"url","id":"secondary_link","default":"/collections/all"},{"type":"text","id":"image","default":"pulse-hero-campaign.svg"}],"presets":[{"name":"Hero campaign"}]}{% endschema %}
