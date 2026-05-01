@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "hero": {"type":"hero-campaign"},
+    "marquee": {"type":"announcement-marquee"},
+    "story": {"type":"split-performance-story"},
+    "activity": {"type":"shop-by-activity"},
+    "showcase": {"type":"product-showcase-premium"},
+    "promo": {"type":"promo-tiles"},
+    "lookbook": {"type":"lookbook-editorial"},
+    "shoplook": {"type":"shop-the-look-safe"},
+    "material": {"type":"material-technology"},
+    "beforeafter": {"type":"before-after-performance"},
+    "countdown": {"type":"countdown-drop-safe"},
+    "testimonials": {"type":"testimonials-premium"},
+    "press": {"type":"press-logo-list"},
+    "benefits": {"type":"benefits-trust"},
+    "faq": {"type":"faq-premium"},
+    "stats": {"type":"performance-stats-band"},
+    "newsletter": {"type":"newsletter-drop"},
+    "floating": {"type":"floating-cta"}
+  },
+  "order": ["hero","marquee","story","activity","showcase","promo","lookbook","shoplook","material","beforeafter","countdown","testimonials","press","benefits","faq","stats","newsletter","floating"]
+}
